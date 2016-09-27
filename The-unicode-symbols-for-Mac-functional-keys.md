@@ -1,3 +1,4 @@
+```html
 HTML Entity     GLYPH  NAME
 &#63743;              Apple
 &#8984;         ⌘      Command, Cmd, Clover, (formerly) Apple
@@ -26,3 +27,4 @@ HTML Entity     GLYPH  NAME
 &#8676;         ⇤      Shift Tab, Tab Left, Back-tab
 &#9250;         ␢      Space, Blank
 &#9251;         **␣**  Space, Blank
+```
