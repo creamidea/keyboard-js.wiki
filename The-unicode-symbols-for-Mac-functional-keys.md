@@ -28,3 +28,5 @@ HTML Entity     GLYPH  NAME
 &#9250;         ␢      Space, Blank
 &#9251;         **␣**  Space, Blank
 ```
+
+Referenc: http://apple.stackexchange.com/a/55729
